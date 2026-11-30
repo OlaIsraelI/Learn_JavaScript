@@ -37,8 +37,8 @@
           </p>
 
           <div class="milestone-grid">
-            <article id="milestone-id" class="milestone-card">
-              <h3></h3>
+            <article id="milestone-1" class="milestone-card">
+              <h3>Milestone 1: Discovery &amp; User Flows</h3>
               <p class="milestone-meta">
                 Status: Approved &bull; Target: Week 2 &bull; Tranche 1 (30%)
               </p>
@@ -48,9 +48,108 @@
                 started.
               </p>
             </article>
+
+            <article id="milestone-2" class="milestone-card">
+              <h3>Milestone 2: UI System &amp; Responsive Views</h3>
+              <p class="milestone-meta">
+                Status: In Review &bull; Target: Week 4 &bull; Tranche 2 (40%)
+              </p>
+              <p class="measure-text">
+                Delivered component Tokens, Mobile first layouts, and form
+                states across Desktop and Mobile viewpoints for client
+                feedbacks.
+              </p>
+            </article>
+
+            <article id="milestone-3" class="milestone-card">
+              <h3></h3>
+              <p class="milestone-meta"></p>
+              <p class="measure-text"></p>
+            </article>
+
+            <article id="milestone-4" class="milestone-card">
+              <h3></h3>
+              <p class="milestone-meta"></p>
+              <p class="measure-text"></p>
+            </article>
           </div>
+        </section>
+
+        <section id="scope-inquiry" class="ledger-section">
+          <h2></h2>
+          <p class="measure-text"></p>
+
+          <form action="#" method="post" class="scope-form">
+            <div class="form-field">
+              <label for="client-contact-name">Client Name</label>
+              <input
+                id="client-contact-name"
+                name="client_name"
+                type="text"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="client-contact-email">Client Email</label>
+              <input
+                id="client-contact-email"
+                name="client-email"
+                type="email"
+                aria-describedby="email-hint"
+                required
+              />
+              <p id="email-hint" class="field-hint">
+                Milestone receipt and follow-up notes are sent to this address.
+              </p>
+            </div>
+
+            <div class="form-field">
+              <label for="milestone-change-note"
+                >Scope or Revision Details</label
+              >
+              <textarea
+                id="milestone-change-note"
+                name="milestone_chnage_note"
+                rows="4"
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-action">
+              <button type="submit" class="action-btn">
+                Sumit Milestone Note
+              </button>
+              <button type="submit" class="action-btn" disabled>
+                Lock Invoice (Pending Approval)
+              </button>
+            </div>
+          </form>
         </section>
       </main>
     </div>
+
+    <aside id="billing-terms" class="ledger-section billing-aside">
+      <h2>Billing &amp; Revision Terms</h2>
+      <p class="measure-text">
+        <strong>Revision Window:</strong> Each Milestone includes up to two
+        rounds of feedback within five business days of delivery.
+      </p>
+      <p class="measure-text">
+        <strong>Out-of-Scope Changes:</strong> New features or extra screens
+        outside the milestone brief are scoped seperately before works begins.
+      </p>
+      <p class="measure-text">
+        <strong>Payment Schedule:</strong> Invoices are issued upon milestone
+        sign-off with 14-net settlement terms.
+      </p>
+    </aside>
+
+    <footer class="site-footer">
+      <p>
+        &copy; 2026 NairaLedger | Semantic HTML, Cascade &amp; Responsive CSS
+        Reference.
+      </p>
+    </footer>
   </body>
 </html>
