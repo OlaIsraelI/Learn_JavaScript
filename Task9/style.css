@@ -19,7 +19,7 @@ body {
   margin-top: 0;
 }
 
-/*The header elements and it's other elements contained within it */
+/*The header elements and it's other elements style is contained within this block*/
 .site-header {
   background-color: #261c0a;
   color: #fffbeb;
@@ -65,7 +65,7 @@ body {
   background-color: #45320f;
 }
 
-/*The main element within the div elements, and every other element contained within them */
+/*The main element within the div elements, and every other element style is contained within this block */
 
 /*Mobile first layout container */
 .dashboard-layout {
@@ -131,4 +131,111 @@ body {
   border-radius: 0.375rem;
   margin: 0.75rem 0 1rem;
   text-align: center;
+}
+
+/*The second section element, and Form field styling are contained within this block */
+.form-field {
+  margin-bottom: 1rem;
+}
+.form-field label {
+  display: block;
+  font-weight: 600;
+  color: #261c0a;
+  margin-bottom: 0.375rem;
+}
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #d97706;
+  border-radius: 0.375rem;
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #261c0a;
+  background-color: #ffffff;
+}
+.form-field textarea:hover {
+  border-color: #92400e;
+  background-color: #ffffff;
+}
+.form-field input:focus-visible,
+.form-field textarea:focus-visible {
+  outline: 3px solid #d97706;
+  outline-offset: 2px;
+  border-color: #78350f;
+  background-color: #ffffff;
+}
+.field-hint {
+  margin: 0.375rem 0 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: #78350f;
+}
+.form-action {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+.gold-btn {
+  display: inline-block;
+  padding: 0.65rem 1.25rem;
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: 1.2;
+  font-weight: 600;
+  color: #fffbeb;
+  background-color: #b45309;
+  border: 2px solid #92400e;
+  border-radius: 0.375rem;
+  cursor: pointer;
+}
+.gold-btn:hover:not(:disabled) {
+  background-color: #92400e;
+  border-color: #78350f;
+}
+.gold-btn:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+.gold-btn:disabled {
+  background-color: #fde68a;
+  border-color: #fcd34d;
+  color: #92400e;
+  cursor: not-allowed;
+}
+
+/*The aside element styling is contained within this block */
+.protocol-aside {
+  background-color: #fef3c7;
+}
+
+/*The footer element styling is contained within this block */
+.site-footer {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  color: #78350f;
+  background-color: #fef367;
+  border-top: 1px solid #fcd34d;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+/*Media Query for display responsiveness */
+
+/*Tablet breakpoint: 2x2 grid for the four revision blocks*/
+@media (min-width: 680px) {
+  .block-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/*Desktop breakpoint: main column + Revision protocol slidebar*/
+@media (min-width: 960px) {
+  .dashboard-layout {
+    grid-template-columns: minmax(0, 2.25fr) minmax(0, 1fr);
+    align-items: start;
+  }
 }

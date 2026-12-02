@@ -158,8 +158,89 @@
           </div>
         </section>
 
-        <section></section>
+        <section id="revison-logger" class="dashboarc-section">
+          <h2>Log a Revision Session.</h2>
+          <p class="measure-text">
+            Record what you have just reviewed so your next study pass targets
+            weak spots first.
+          </p>
+
+          <form action="#" method="post" class="revision-form">
+            <div class="form-field">
+              <label for="subject-name">Subject Reviewed</label>
+              <input
+                id="subject-name"
+                name="subtect_name"
+                type="name"
+                placeholder="e.g., Applied Mathematics or AI Engineering..."
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label id="study-hours">Focused Study Hours</label>
+              <input
+                id="study-hours"
+                name="study_hours"
+                type="number"
+                min="0.5"
+                max="12"
+                step="0.5"
+                aria-describedby="hours-hint"
+                required
+              />
+              <p id="hours-hint" class="field-hint">
+                Enter Uninterrupted time in half-hour increments (0.5 to 12
+                hours.)
+              </p>
+            </div>
+
+            <div class="form-field">
+              <label for="recall-notes"
+                >Key Takeaways &amp; Gaps to Revisit</label
+              >
+              <textarea
+                id="recall-notes"
+                name="recall_notes"
+                row="5"
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-field">
+              <button type="submit" class="gold-btn">
+                Save Revision Entry
+              </button>
+              <button type="button" class="gold-btn" disabled>
+                Export Exam Report (Soon)
+              </button>
+            </div>
+          </form>
+        </section>
       </main>
+
+      <aside id="revision-protocol" class="dashboard-section protocol-aside">
+        <h2>Exam Revision Protocol</h2>
+        <p class="measure-text">
+          <strong>Active Recall First: </strong>Close notes and test yourself on
+          definitions, steps, and comparisons before re-reading explanations.
+        </p>
+        <p class="measure-text">
+          <strong>Alternate Modes: </strong>Pair Technical or mathematical
+          blocks with strategy, media or human-centered blocks to stay sharp.
+        </p>
+        <p class="measure-text">
+          <strong>Spaced Checkpoints: </strong>Revisit missing concepts after 24
+          hours, 3 days, and 7 days rather than carmming everything at once.
+        </p>
+      </aside>
     </div>
+
+    <footer class="site-footer">
+      <p>
+        &copy; Ola is easy 2026 | Personal Study &amp; Examnination Revision
+        Dashboard | Gold-tone Responsive Layout
+      </p>
+    </footer>
   </body>
 </html>
