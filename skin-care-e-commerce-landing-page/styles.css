@@ -106,7 +106,7 @@ body {
 .primary-nav a:hover {
   background-color: #cdcbc0;
   color: #333333;
-  text-decoration: underline;
+  text-decoration: none;
   text-underline-offset: 4px;
 }
 
