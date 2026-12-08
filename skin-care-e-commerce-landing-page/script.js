@@ -10,7 +10,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (slides.length === 0) return;
 
   let currentIndex = 0;
-  let autoPlayId = null;
+  let timerId = null;
   const intervalMs = 5000;
 
   function showSlide(index) {
@@ -18,15 +18,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
     slides.forEach((slide, i) => {
       const isCurrent = i === currentIndex;
-      if (isCurrent) {
-        slide.hidden = false;
-        requestAnimationFrame(() => {
-          slide.classList.add("is-active");
-        });
-      } else {
-        slide.classList.remove("is-active");
-        slide.hidden = true;
-      }
+      slide.hidden = false;
+      slide.classList.toggle("is-active", isCurrent);
+      slide.setAttribute("aria-hidden", String(!isCurrent));
     });
 
     dots.forEach((dot, i) => {
@@ -36,44 +30,49 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  function startAutoPlay() {
-    stopAutoPlay();
-    autoPlayId = setInterval(() => {
+  function startTimer() {
+    stopTimer();
+    timerId = window.setInterval(() => {
       showSlide(currentIndex + 1);
     }, intervalMs);
   }
 
-  function stopAutoPlay() {
-    if (autoPlayId !== null) {
-      clearInterval(autoPlayId);
-      autoPlayId = null;
+  function stopTimer() {
+    if (timerId !== null) {
+      window.clearInterval(timerId);
+      timerId = null;
     }
   }
 
   if (prevBtn) {
     prevBtn.addEventListener("click", () => {
       showSlide(currentIndex - 1);
-      startAutoPlay();
+      startTimer();
     });
   }
 
   if (nextBtn) {
     nextBtn.addEventListener("click", () => {
       showSlide(currentIndex + 1);
-      startAutoPlay();
+      startTimer();
     });
   }
 
   dots.forEach((dot, index) => {
     dot.addEventListener("click", () => {
       showSlide(index);
-      startAutoPlay();
+      startTimer();
     });
   });
 
-  carousel.addEventListener("mouseenter", stopAutoPlay);
-  carousel.addEventListener("mouseleave", startAutoPlay);
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) {
+      stopTimer();
+    } else {
+      startTimer();
+    }
+  });
 
   showSlide(0);
-  startAutoPlay();
+  startTimer();
 });
