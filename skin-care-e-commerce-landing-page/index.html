@@ -81,29 +81,11 @@
     </header>
 
     <main>
-      <!-- <section id="hero" class="hero-section" aria-labelledby="hero-heading">
-        <div class="hero-inner">
-          <div class="hero-content">
-            <p class="hero-eyebrow">
-              TREAT YOUR BODY WITH BARRIER-FIRST BOTANICAL FORMULATIONS
-            </p>
-            <h1 id="hero-heading">Highly Effective Body Care</h1>
-            <p class="hero-discription">
-              Crafted with bio-fermented ceramides and calming plant lipids to
-              deeply hydrate, strengthen, and illuminate every skin type. Vegan,
-              natural, skin-friendly and rich in effective biotechnological
-              ingredients.
-            </p>
-            <a href="shop" class="btn-discover">Discover More</a>
-          </div>
-        </div>
-      </section> -->
-
       <section
         id="hero"
         class="hero-carousel"
         aria-roledescription="carousel"
-        aia-label="Featured skincare collections"
+        aria-label="Featured skincare collections"
       >
         <div class="hero-track">
           <article
@@ -113,7 +95,7 @@
           >
             <div class="hero-inner">
               <div class="hero-content">
-                <p hero-eyebrow>
+                <p class="hero-eyebrow">
                   TREAT YOUR BODY WITH BARRIER-FIRST BOTANICAL FORMULATIONS
                 </p>
                 <h1>Highly Effective Body Care</h1>
@@ -129,13 +111,14 @@
           </article>
 
           <article
-            class="hero-slide hero-slide--2 is-active"
+            class="hero-slide hero-slide--2"
             aria-roledescription="slide"
             aria-label="Slide 2 of 3"
+            hidden
           >
             <div class="hero-inner">
               <div class="hero-content">
-                <p hero-eyebrow>DAILY HYDRATION RITUAL</p>
+                <p class="hero-eyebrow">DAILY HYDRATION RITUAL</p>
                 <h2>Lightweight Moisture Locked In for 24 Hours</h2>
                 <p class="hero-description">
                   Layer our hyaluronic botanical essence and squalane emulsion
@@ -147,13 +130,14 @@
           </article>
 
           <article
-            class="hero-slide hero-slide--3 is-active"
+            class="hero-slide hero-slide--3"
             aria-roledescription="slide"
             aria-label="Slide 3 of 3"
+            hidden
           >
             <div class="hero-inner">
               <div class="hero-content">
-                <p hero-eyebrow>GENTLE NIGHT REPAIR</p>
+                <p class="hero-eyebrow">GENTLE NIGHT REPAIR</p>
                 <h2>Overnight Recovery for Sensitive Skin</h2>
                 <p class="hero-description">
                   Wake up to calmer, visibly smoother skin with bakuchiol, oat
@@ -184,11 +168,18 @@
               aria-label="Show slide 1"
               data-carousel-dot="0"
             ></button>
-
             <button
               type="button"
               class="carousel-dot"
-              rol="tab"
+              role="tab"
+              aria-selected="false"
+              aria-label="Show slide 2"
+              data-carousel-dot="1"
+            ></button>
+            <button
+              type="button"
+              class="carousel-dot"
+              role="tab"
               aria-selected="false"
               aria-label="Show slide 3"
               data-carousel-dot="2"
@@ -199,7 +190,7 @@
             type="button"
             class="carousel-arrow"
             data-carousel-next
-            aria-label="Next Slide"
+            aria-label="Next slide"
           >
             <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
           </button>
