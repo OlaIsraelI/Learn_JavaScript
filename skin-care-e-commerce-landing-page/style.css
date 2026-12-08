@@ -1,0 +1,49 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  font-size: 16px;
+}
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333333;
+  background-color: #fbfefb;
+}
+
+/*Header element and the navigation bar*/
+.site-header {
+  background-color: #fbfefb;
+  border-color: 1px solid #cdcbc0;
+}
+
+/*Announcement bar */
+.announcement-bar {
+  background-color: #333333;
+  color: #ffffff;
+  text-align: center;
+  padding: 0.55rem 1rem;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+.announcement-bar p {
+  margin: 0;
+}
+.announcement-bar a {
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  text-underline-offset: 3px;
+  border-radius: 0.2rem;
+}
+.announcement-bar a:hover {
+  color: #cdcbc0;
+}
+.announcement-bar :focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
