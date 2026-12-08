@@ -326,6 +326,71 @@ body {
   outline-offset: 3px;
 }
 
+/*Carousel Bottom control*/
+.hero-controls {
+  position: absolute;
+  left: 50%;
+  bottom: 1.25rem;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.35rem 0.75rem;
+  background-color: rgba(51, 51, 51, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+}
+
+.carousel-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.15rem;
+  height: 2.15rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background-color: transparent;
+  color: #ffffff;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.carousel-arrow:hover {
+  background-color: #fbfefb;
+  color: #333333;
+}
+
+.carousel-arrow:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.carousel-dots {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.carousel-dot {
+  width: 0.65rem;
+  height: 0.65rem;
+  padding: 0;
+  border: 1.5px solid #ffffff;
+  border-radius: 999px;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.carousel-dot.is-active {
+  background-color: #ffffff;
+  transform: scale(1.15);
+}
+
+.carousel-dot:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+}
+
 /* Mobile device (<= 679px) */
 @media (max-width: 679px) {
   .announcement-bar {
@@ -374,6 +439,24 @@ body {
   }
 }
 
+.hero-slide {
+  padding: 2.5rem 0.75rem 4.75rem;
+}
+
+.hero-inner {
+  min-height: 19.5rem;
+}
+
+.hero-content h1,
+.hero-content h2 {
+  font-size: 1.75rem;
+}
+
+.btn-discover {
+  width: 100%;
+  text-align: center;
+}
+
 /* Tablet refinement (680px - 959px, including 760 x 1024) */
 @media (min-width: 680px) and (max-width: 959px) {
   .navigation-bar {
@@ -384,6 +467,23 @@ body {
   .primary-nav {
     gap: 0.4rem 1.5rem;
   }
+}
+
+.hero-slide {
+  padding: 5.5rem 1.5rem 6.35rem;
+}
+
+.her-inner {
+  min-height: 29rem;
+}
+
+.hero-content h1,
+.hero-content h2 {
+  font-size: 2.85rem;
+}
+
+.hero-description {
+  font-size: 1.0625rem;
 }
 
 /* Desktop device (>= 960px): Left Nav | Center Logo | Right Utility Icons */
