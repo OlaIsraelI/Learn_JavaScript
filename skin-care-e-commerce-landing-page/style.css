@@ -47,3 +47,11 @@ body {
   outline: 3px solid #ffffff;
   outline-offset: 2px;
 }
+
+/*Responsive behaviour for desktop and mobile device */
+@media (max-width: 679px) {
+  .announcement-bar {
+    font-size: 0.8125rem;
+    padding: 0.5rem 0.75rem;
+  }
+}
