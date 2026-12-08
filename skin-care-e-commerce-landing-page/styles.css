@@ -206,6 +206,26 @@ body {
   background-color: #fbfefb;
 }
 
+/*Hero Section*/
+.hero-section {
+  background-color: #cdcbc0;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(51, 51, 51, 0.78) 0%,
+      rgba(51, 51, 51, 0.52) 55%,
+      rgba(51, 51, 51, 0.25) 100%
+    ),
+    url(https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=1600&q=80);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #ffffff;
+  padding: 3.5rem 1.25rem;
+}
+.hero-inner {
+}
+
 /* Mobile device (<= 679px) */
 @media (max-width: 679px) {
   .announcement-bar {
