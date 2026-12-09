@@ -689,7 +689,7 @@ body {
   padding: 0;
   border: none;
   background-color: transparent;
-  color: #333333;
+  color: #cdcbc0;
   font-size: 0.9375rem;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -704,7 +704,7 @@ body {
 }
 
 .btn-all-products:hover span {
-  text-decoration: underline;
+  text-decoration: none;
   text-underline-offset: 4px;
 }
 
