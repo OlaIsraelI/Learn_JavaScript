@@ -477,6 +477,50 @@ body {
   border: 1px solid rgba(51, 51, 51, 0.28);
 }
 
+/*Section 3: Featured Products*/
+.products-section {
+  background-color: #fbfefb;
+  columns: #333333;
+  padding: 3.5rem 1.25rem;
+}
+
+.products-inner {
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+.products-header {
+  text-align: center;
+  max-width: 40rem;
+  margin: 0 auto 2.5rem;
+}
+
+.product-eyebrows {
+  margin: 0 0 0.5rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #333333;
+}
+
+.products-header h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.85rem;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #333333;
+}
+
+.products-subtitle {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333333;
+}
+
+/*Mobile First Grid: 1 Column on phones*/
+
 /* Mobile device (<= 679px) */
 @media (max-width: 679px) {
   .announcement-bar {
