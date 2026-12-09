@@ -794,26 +794,7 @@ body {
 }
 
 .btn-all-products {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  background-color: transparent;
-  color: #cdcbc0;
-  font-size: 0.9375rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-decoration: none;
-  cursor: pointer;
-}
-
-.btn-all-products:hover {
-  color: #333333;
-  text-decoration: none;
-}
-
-.btn-all-products:focus-visible {
-  outline: 3px solid #333333;
-  outline-offset: 3px;
+  width: 100%;
 }
 
 /* Tablet refinement (680px - 959px, including 760 x 1024) */
