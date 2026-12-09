@@ -411,6 +411,72 @@ body {
   outline-offset: 3px;
 }
 
+/*Section 2: Split Feature*/
+.split-feature-section {
+  background-color: #fbfefb;
+  color: #333333;
+  padding: 3rem 1.25rem;
+  border-top: 1px solid rgba(51, 51, 51, 0.14);
+}
+
+.split-feature-inner {
+  max-width: 80rem;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.split-media,
+.split-content {
+  min-width: 0;
+}
+
+.split-image {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  max-height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  border-radius: 0.25rem;
+}
+
+.split-eyebrow {
+  margin: 0 0 0.65rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #333333;
+}
+
+.split-content h2 {
+  margin: 0 0 1rem;
+  font-size: 1.75rem;
+  line-height: 1.22;
+  font-weight: 700;
+  color: #333333;
+}
+
+.split-copy {
+  margin: 0 0 1.25rem;
+  font-size: 1rem;
+  line-height: 1.65;
+  max-width: 56ch;
+  color: #333333;
+}
+
+.split-note {
+  display: inline-block;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #333333;
+  padding: 0.75rem;
+  border: 1px solid rgba(51, 51, 51, 0.28);
+}
+
 /* Mobile device (<= 679px) */
 @media (max-width: 679px) {
   .announcement-bar {
@@ -472,8 +538,20 @@ body {
   }
 
   .btn-discover {
-    width: 100%;
+    width: 70%;
     text-align: center;
+  }
+
+  .split-feature-section {
+    padding: 2.25rem 0.75rem;
+  }
+
+  .split-feature-inner {
+    gap: 1.5rem;
+  }
+
+  .split-content h2 {
+    font-size: 1.5rem;
   }
 }
 
@@ -494,6 +572,10 @@ body {
 
   .hero-inner {
     min-height: 24rem;
+  }
+
+  .split-feature-section {
+    padding: 3rem 1.5rem;
   }
 }
 
@@ -533,5 +615,18 @@ body {
 
   .hero-description {
     font-size: 1.0625rem;
+  }
+
+  .split-feature-section {
+    padding: 4.5rem 1.5rem;
+  }
+
+  .split-feature-inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3rem;
+  }
+
+  .split-content h2 {
+    font-size: 2.25rem;
   }
 }
