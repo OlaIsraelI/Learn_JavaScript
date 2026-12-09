@@ -520,6 +520,196 @@ body {
 }
 
 /*Mobile First Grid: 1 Column on phones*/
+.products-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.product-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background-color: #f2f3ec;
+  border: 1px solid rgba(51, 51, 51, 0.12);
+  border-radius: 0.25rem;
+  padding: 1.25rem;
+  transition:
+    background-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.product-card:hover,
+.product-card:focus-within {
+  background-color: #cdcbc0;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(51, 51, 51, 0.12);
+}
+
+/*Top right favourite icon button*/
+.fav-btn {
+  position: absolute;
+  top: 0.85rem;
+  right: 0.85rem;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 1px solid rgba(51, 51, 51, 0.2);
+  border-radius: 999px;
+  background-color: #fbfefb;
+  color: #333333;
+  cursor: pointer;
+}
+
+.fav-btn:hover {
+  background-color: #333333;
+  color: #ffffff;
+  border-color: #333333;
+}
+
+.fav-btn[aria-pressed="true"] {
+  background-color: #333333;
+  color: #ffffff;
+  border-color: #333333;
+}
+
+.fav-btn:focus-visible {
+  outline: 3px solid #333333;
+  outline-offset: 2px;
+}
+
+.product-media {
+  margin-bottom: 1rem;
+  overflow: hidden;
+  border-radius: 0.2rem;
+}
+
+.product-image {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 14rem;
+  object-fit: cover;
+  object-position: center;
+}
+
+.product-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex: 1;
+}
+
+.product-name {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: #333333;
+}
+
+.product-ingredient {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #333333;
+}
+
+.product-size {
+  margin: 0.2rem 0 0;
+  font-size: 0.8125rem;
+  color: rgba(51, 51, 51, 0.78);
+}
+
+.product-price {
+  margin: 0.45rem 0 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #333333;
+}
+
+/*Add to Cart button: revealed on hover/ focus-within on desktop, always accessible on touch*/
+
+.product-action {
+  margin-top: 1rem;
+}
+
+.btn-add-cart {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background-color: #333333;
+  color: #ffffff;
+  border: 2px solid #333333;
+  border-radius: 0.25rem;
+  font-family: inherit;
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease,
+    background-color 0.2s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn-add-cart {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  .product-card:hover .btn-add-cart,
+  .product-card:focus-within .btn-add-cart {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .btn-add-cart:hover {
+    background-color: #fbfefb;
+    color: #333333;
+  }
+
+  .btn-add-cart:focus-visible {
+    outline: 3px solid #333333;
+    outline-offset: 2px;
+  }
+}
+
+/*Section Bottom Controller*/
+.products-footer {
+  margin-top: 2.5rem;
+  text-align: center;
+}
+
+.btn-all-products {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.85rem 1.85rem;
+  background-color: transparent;
+  color: #333333;
+  border: 2px solid #333333;
+  border-radius: 0.25rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-all-products:hover {
+  background-color: #333333;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.btn-all-products:focus-visible {
+  outline: 3px solid #333333;
+  outline-offset: 3px;
+}
 
 /* Mobile device (<= 679px) */
 @media (max-width: 679px) {
@@ -599,6 +789,18 @@ body {
   }
 }
 
+.products-section {
+  padding: 2.5rem 0.75rem;
+}
+
+.products-header h2 {
+  font-size: 1.55rem;
+}
+
+.btn-all-products {
+  width: 100%;
+}
+
 /* Tablet refinement (680px - 959px, including 760 x 1024) */
 @media (min-width: 680px) and (max-width: 959px) {
   .navigation-bar {
@@ -620,6 +822,14 @@ body {
 
   .split-feature-section {
     padding: 3rem 1.5rem;
+  }
+
+  .products-section {
+    padding: 3.5rem 1.5rem;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -672,5 +882,17 @@ body {
 
   .split-content h2 {
     font-size: 2.25rem;
+  }
+
+  .products-section {
+    padding: 4.5rem 1.5rem;
+  }
+
+  .products-header h2 {
+    font-size: 2.25rem;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
