@@ -78,3 +78,5 @@ document.addEventListener("DOMContentLoaded", () => {
   showSlide(0);
   startTimer();
 });
+
+/**/

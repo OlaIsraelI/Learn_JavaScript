@@ -681,18 +681,15 @@ body {
 .products-footer {
   margin-top: 2.5rem;
   text-align: center;
+  justify-content: flex-start;
 }
 
 .btn-all-products {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
   gap: 0.6rem;
-  padding: 0.85rem 1.85rem;
   background-color: transparent;
-  color: #333333;
-  border: 2px solid #333333;
-  border-radius: 0.25rem;
+  color: #cdcbc0;
   font-size: 0.9375rem;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -701,8 +698,7 @@ body {
 }
 
 .btn-all-products:hover {
-  background-color: #333333;
-  color: #ffffff;
+  color: #333333;
   text-decoration: none;
 }
 
@@ -798,7 +794,26 @@ body {
 }
 
 .btn-all-products {
-  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  background-color: transparent;
+  color: #cdcbc0;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-all-products:hover {
+  color: #333333;
+  text-decoration: none;
+}
+
+.btn-all-products:focus-visible {
+  outline: 3px solid #333333;
+  outline-offset: 3px;
 }
 
 /* Tablet refinement (680px - 959px, including 760 x 1024) */
