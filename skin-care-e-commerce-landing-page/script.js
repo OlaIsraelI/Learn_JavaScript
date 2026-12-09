@@ -1,3 +1,5 @@
+/* Script for Carousel control */
+
 document.addEventListener("DOMContentLoaded", () => {
   const carousel = document.querySelector(".hero-carousel");
   if (!carousel) return;
