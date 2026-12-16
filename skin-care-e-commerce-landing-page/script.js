@@ -105,3 +105,87 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 });
+
+/* Section 4: Custom Testimony Slider */
+document.addEventListener("DOMContentLoaded", () => {
+  const testimonialsSection = document.querySelector(".testimonials-section");
+  if (!testimonialsSection) return;
+
+  const slides = Array.from(
+    testimonialsSection.querySelectorAll(".testimonial-slide"),
+  );
+  const dots = Array.from(
+    testimonialsSection.querySelectorAll("[data-testimonial-dot]"),
+  );
+  const prevBtn = testimonialsSection.querySelector("[data-testimonial-prev]");
+  const nextBtn = testimonialsSection.querySelector("[data-testimonial-next]");
+
+  if (slides.length === 0) return;
+
+  let currentIndex = 0;
+  let timerId = null;
+  const intervalMs = 5000;
+
+  function showTestimony(index) {
+    currentIndex = (index + slides.length) % slides.length;
+
+    slides.forEach((slide, i) => {
+      const isCurrent = i === currentIndex;
+      slide.hidden = !isCurrent;
+      slide.classList.toggle("is-active", isCurrent);
+      slide.setAttribute("aria-hidden", String(!isCurrent));
+    });
+
+    dots.forEach((dot, i) => {
+      const isCurrent = i === currentIndex;
+      dot.classList.toggle("is-active", isCurrent);
+      dot.setAttribute("aria-selected", String(isCurrent));
+    });
+  }
+
+  function startTimer() {
+    stopTimer();
+    timerId = window.setInterval(() => {
+      showTestimony(currentIndex + 1);
+    }, intervalMs);
+  }
+
+  function stopTimer() {
+    if (timerId !== null) {
+      window.clearInterval(timerId);
+      timerId = null;
+    }
+  }
+
+  if (prevBtn) {
+    prevBtn.addEventListener("click", () => {
+      showTestimony(currentIndex - 1);
+      startTimer();
+    });
+  }
+
+  if (nextBtn) {
+    nextBtn.addEventListener("click", () => {
+      showTestimony(currentIndex + 1);
+      startTimer();
+    });
+  }
+
+  dots.forEach((dot, index) => {
+    dot.addEventListener("click", () => {
+      showTestimony(index);
+      startTimer();
+    });
+  });
+
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) {
+      stopTimer();
+    } else {
+      startTimer();
+    }
+  });
+
+  showTestimony(0);
+  startTimer();
+});
