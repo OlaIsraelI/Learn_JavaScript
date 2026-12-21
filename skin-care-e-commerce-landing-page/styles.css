@@ -991,7 +991,7 @@ body {
 .blogs-grid {
   display: flex;
   grid-template-columns: 1fr;
-  margin-top: 5rem;
+  margin-top: 3.5rem;
   gap: 1.5rem;
   grid-auto-rows: 1fr;
   align-items: stretch;
