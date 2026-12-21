@@ -951,6 +951,178 @@ body {
 }
 
 /*Section 6: The Blogs Section*/
+.blogs-section {
+  background-color: #fbfefb;
+  color: #333333;
+  padding: 4rem 1.25rem;
+  border-top: 1px solid rgba(51, 51, 51, 0.14);
+}
+
+.blogs-inner {
+  max-width: 80rem;
+  margin: auto;
+}
+
+.blogs-header {
+  text-align: center;
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+.blogs-header h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+  line-height: 1.22;
+  font-weight: 700;
+  color: #333333;
+}
+
+.blogs-eyebrow {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.14rem;
+  text-transform: uppercase;
+  color: #333333;
+}
+
+/*Mobile-first grid: 1 column on phones*/
+
+.blogs-grid {
+  display: flex;
+  grid-template-columns: 1fr;
+  margin-top: 5rem;
+  gap: 1.5rem;
+  grid-auto-rows: 1fr;
+  align-items: stretch;
+}
+
+.blogs-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+  min-width: 0;
+  max-width: 100%;
+  background-color: #f2f3ec;
+  border: 1px solid rgba(51, 51, 51, 0.12);
+  border-radius: 0.25rem;
+  overflow: hidden;
+  transition:
+    background-color 0.25s ease,
+    transform 0.25s ease box-shadow 0.25s ease;
+  box-shadow: 0.25s ease;
+}
+
+.blog-card:hover,
+.blog-card:focus-within {
+  background-color: #cdcbc0;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(51, 51, 51, 0.1);
+}
+
+.blog-media {
+  flex: 0 0 auto;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.blog-image {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.3s ease;
+}
+
+.blog-card:hover .blog-image {
+  transform: scale(1.03);
+}
+
+.blog-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+  min-width: 0;
+  padding: 1.25rem;
+}
+
+.blog-title {
+  margin: 0 0 0.5rem;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #333333;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+.blog-subtitle {
+  margin: 0 0 1.25rem;
+  font-size: 0.9375rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #333333;
+  flex: 1;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+.blog-read-more {
+  align-self: flex-start;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #333333;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.blog-read-more:hover {
+  color: #000000;
+}
+
+.blog-read-more:focus-visible {
+  outline: 3px solid #333333;
+  outline-offset: 3px;
+}
+
+.blogs-footer {
+  margin-top: 2.5rem;
+  text-align: center;
+}
+
+.btn-all-blogs {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  color: #ffffff;
+  border: 2px solid #333333;
+  border-radius: 0.25rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+
+.btn-all-blogs:hover {
+  background-color: #fbfefb;
+  color: #333333;
+  text-decoration: none;
+}
+
+.btn-add-cart:focus-visible {
+  outline: 3px solid #333333;
+  outline-offset: 3px;
+}
 
 /* Mobile device (<= 679px) */
 @media (max-width: 679px) {
@@ -1039,6 +1211,14 @@ body {
   .social-section {
     padding: 2.75rem 0.75rem;
   }
+
+  .blogs-section {
+    padding: 2.75rem 0.75rem;
+  }
+
+  .blogs-header h2 {
+    font-size: 1.5rem;
+  }
 }
 
 /* Tablet refinement (680px - 959px, including 760 x 1024) */
@@ -1085,6 +1265,14 @@ body {
   }
 
   .social-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .blogs-section {
+    padding: 3.5rem 1.5rem;
+  }
+
+  .blogs-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -1171,5 +1359,17 @@ body {
   .social-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1.5rem;
+  }
+
+  .blogs-section {
+    padding: 4.5rem 1.5rem;
+  }
+
+  .blogs-header h2 {
+    font-size: 2.25rem;
+  }
+
+  .blogs-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
